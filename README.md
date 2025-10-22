@@ -4,7 +4,7 @@ A simple **computer vision project** that detects road lane lines in **images an
 
 ---
 
-##  How It Works
+##  Working
 1. Convert frame to **grayscale**
 2. Apply **Canny edge detection**
 3. Mask the **region of interest (ROI)**
